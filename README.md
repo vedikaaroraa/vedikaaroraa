@@ -1,6 +1,6 @@
 ### hi, i'm vedika
 
-econ at stanford. i'm not a CS person, i build with AI anyway, and i test what it gets wrong about the law.
+econ at stanford. i wrote my first code this december, with claude code. here's what i've shipped since.
 
 **things i've built**
 
